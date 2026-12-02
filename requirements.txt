@@ -1,0 +1,6 @@
+torch>=2.3,<3
+numpy>=1.24,<2
+Pillow>=10.1,<13
+ml-collections>=0.1.1,<2
+scikit-image>=0.25.2,<1
+tqdm>=4.65,<5
